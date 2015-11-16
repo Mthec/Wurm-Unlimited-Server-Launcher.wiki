@@ -9,7 +9,7 @@ Wurm Unlimited Server Launcher is a new launcher based on the official Wurm Unli
 
 You can run the launcher from it's icon, but it's better to run it from the command-line so that any errors are not lost on exit.
 
-See this page for command line options.  Coming soon.
+[See this page for command line options.](https://github.com/Mthec/Wurm-Unlimited-Server-Launcher/wiki/Command-line-options)
 
 ## Modders
 Modding guide coming soon.
