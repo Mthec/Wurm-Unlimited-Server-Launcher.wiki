@@ -1,8 +1,7 @@
 Along with the command line options that the official launcher uses, there are some additional ones for this launcher.
 
 ### Official options
-
-Coming soon.
+[List of options and there use on Wurmpedia](http://www.wurmpedia.com/index.php/Server_administration_%28Wurm_Unlimited%29#Command_Line_Arguments)
 
 ### Other options
 `dumpsettings=<name>`
