@@ -15,5 +15,6 @@ You can run the launcher from it's icon, but it's better to run it from the comm
 Modding guide coming soon.
 
 ## Translators
-[[Test|Translating]]
-Translators guide coming soon.
+If you have any experience with Java and Internationalisation the files are located in `/locales`.
+
+If you don't, or you want some help, see this [[Translating guide|Translating]].
