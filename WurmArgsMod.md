@@ -2,7 +2,7 @@
 
 This is the interface that will allow you to get any arguments passed to the launcher.  You may have used "start=foldername" to start a server without bringing up the official UI.
 
-#### Example
+#### Usage
 
 You also need to implement **WurmMod** when implementing **WurmArgsMod**.
 ```java
@@ -34,7 +34,7 @@ Which would result in:
 ```
 You can specify as many arguments as you want.  `parseArgs` is optional, you only need it if you're not using **WurmUIMod** as well, or if you need the controller at all.  `getArgs` is called quite early on, but still after configure.
 
-#### 
+#### Example
 Here is an example that fetches the arguments from the `mod.properties` file using `configure` and uses them with **WurmUIMod**:
 ```java
 import javafx.scene.control.Label;
