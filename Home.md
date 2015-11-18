@@ -12,7 +12,7 @@ You can run the launcher from it's icon, but it's better to run it from the comm
 [[See this page for command line options.|Command-line-options]]
 
 ## Modders
-Modding guide coming soon.
+For a mini-guide to all of the various options this launcher makes available to your mod, see [[Modding]].
 
 ## Translators
 If you have any experience with Java and Internationalisation the files are located in `/locales`.
