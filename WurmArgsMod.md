@@ -1,6 +1,6 @@
 ### WurmArgsMod
 
-This is the interface that will allow you to get any arguments passed to the launcher.  You may have used "start=foldername" to start a server without bringing up the official UI.
+This is the interface that will allow you to get any arguments passed to the launcher.  You may have used `start=foldername` to start a server without bringing up the official UI.
 
 #### Usage
 
