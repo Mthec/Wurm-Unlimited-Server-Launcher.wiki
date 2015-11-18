@@ -1,7 +1,8 @@
 ### WurmUIMod
 
-#### Example
-This is the interface you need to implement to get something showing in the launcher.  To get started, here is a minimal example:
+This is the interface you need to implement to add elements and get them showing in the launcher.
+
+#### Usage
 ```java
 import javafx.scene.control.Label;
 import javafx.scene.layout.Pane;
@@ -31,7 +32,7 @@ Firstly you need to implement **WurmMod** and **WurmUIMod**.  This requires two 
 
 Depending on exactly what you want to do VBox or GridPane are probably your best bets.  The first automatically stacks any items you pass to it, and the second allows you to place items in numbered columns and rows.  Have a look at some JavaFX tutorials if you're stuck on deciding what to do.
 
-#### Doing something with it
+#### Example
 Here is an expanded example of what you can do adding `Configurable` into the mix:
 ```java
 import javafx.scene.control.Label;
