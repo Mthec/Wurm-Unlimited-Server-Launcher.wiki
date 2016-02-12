@@ -1,4 +1,4 @@
-The new console menu system is fairly straight-forward, ???
+The new console menu system is fairly straight-forward, hopefully...  The menu will list what options are available at the current menu level, then by typing in commands you can explore the various options available.  If you should get into trouble, the global commands should be able to help you out.
 
 ## Global commands
 These can be typed any time, except when a confirmation question appears.
@@ -20,7 +20,25 @@ Go up one menu level.  For example, if you type `players` followed by a user nam
 Lists all the non-global options currently available to you.  Useful if the menu has disappeared of the screen.
 
 ## Menu
-A menu is simply a level of the menu system that contains options.  ???
+A menu is simply a level in the menu system that contains options or other menus.  Simply type the name of a listed menu to enter it.
+
+This saves being overwhelmed by the total number of options available.
+
+For example:
+
+    The Main Menu
+        players
+            Rolf
+                name
+                position_x
+                position_y
+                power
+                server
+                undead
+            John
+                name
+                ...
+            ...
 
 ## Options
 Options do something, what exactly depends on the option.  
@@ -63,7 +81,6 @@ If for some reason you want to set the a value to set, then just type set a seco
 I realise this is a bit complicated, but it shouldn't come up often.  If you can suggest a better way then please, let me know.
 
 ## Option chaining
-
 You can "chain" some options together to save pressing enter and having the next menu appear.
 
 For example, if you want to select a server, and you know what it's called, you can just type the following on the main menu:
