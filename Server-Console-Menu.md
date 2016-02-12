@@ -61,3 +61,17 @@ If for some reason you want to set the a value to set, then just type set a seco
     motd set set
 
 I realise this is a bit complicated, but it shouldn't come up often.  If you can suggest a better way then please, let me know.
+
+## Option chaining
+
+You can "chain" some options together to save pressing enter and having the next menu appear.
+
+For example, if you want to select a server, and you know what it's called, you can just type the following on the main menu:
+
+    select Adventure
+
+Because you know there will be an `Adventure` option, you don't need to wait and see the list.  You can also chain with `menu` and `up`.  So if you find yourself deep in a series of sub-menus, you can do the same as above, like this:
+
+    menu select Adventure
+
+There aren't many levels to the built-in menu system, however if mods implement menus there could be some quite complex structures at some point.
